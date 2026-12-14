@@ -1,0 +1,10 @@
+databricks-sdk
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+openpyxl
+reportlab
+requests
+scikit-learn

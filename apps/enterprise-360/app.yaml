@@ -1,0 +1,6 @@
+command:
+  - uvicorn
+  - app:app
+env:
+  - name: VOLUME_URI
+    value: /Volumes/workspace/default/dataforge_files/enterprise360
